@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2810-faulty-keyboard/) | Easy |
 | [3484-design-spreadsheet](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3484-design-spreadsheet/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3856-trim-trailing-vowels](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3856-trim-trailing-vowels/) | Easy |
 ## Math
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2810-faulty-keyboard/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1717-maximum-score-from-removing-substrings](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
