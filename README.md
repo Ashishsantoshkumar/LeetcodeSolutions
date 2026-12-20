@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1408-string-matching-in-an-array](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/1408-string-matching-in-an-array/) | Easy |
 | [1436-destination-city](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/1436-destination-city/) | Easy |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
+| [1470-shuffle-the-array](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/1470-shuffle-the-array/) | Easy |
 | [1476-subrectangle-queries](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/1476-subrectangle-queries/) | Medium |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/1481-least-number-of-unique-integers-after-k-removals/) | Medium |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
