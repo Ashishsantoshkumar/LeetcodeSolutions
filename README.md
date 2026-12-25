@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2380-time-needed-to-rearrange-a-binary-string](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2380-time-needed-to-rearrange-a-binary-string/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/2810-faulty-keyboard/) | Easy |
+| [3330-find-the-original-typed-string-i](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3484-design-spreadsheet](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3484-design-spreadsheet/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ashishsantoshkumar/LeetcodeSolutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
