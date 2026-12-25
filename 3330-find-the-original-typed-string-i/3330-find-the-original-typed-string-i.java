@@ -2,7 +2,7 @@ class Solution {
     public int possibleStringCount(String word) {
 
         int sum=1;
-        Map<Character,Integer>ans=new HashMap<>();
+        // Map<Character,Integer>ans=new HashMap<>();
 
         StringBuilder sb=new StringBuilder();
         for(char ch:word.toCharArray()){
